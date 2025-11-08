@@ -1,2 +1,4 @@
 # JS-practice
-JS method practice 
+JS method practice
+<br>
+function practice
