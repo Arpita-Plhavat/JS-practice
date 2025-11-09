@@ -1,4 +1,4 @@
 # JS-practice
 JS method practice
 <br>
-function practice(ARPITA !!)
+git function practice(ARPITA !!)
